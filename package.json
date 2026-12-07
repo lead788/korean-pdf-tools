@@ -1,0 +1,53 @@
+{
+  "name": "korean-pdf-tools",
+  "version": "1.0.0",
+  "description": "HTML·DOCX를 PDF로, PDF를 DOCX·이미지로 바꾸고 PDF를 합치는 Node.js 라이브러리 | Convert HTML/DOCX to PDF, PDF to DOCX/images, and merge PDFs.",
+  "keywords": [
+    "korean",
+    "korea",
+    "pdf-convert",
+    "html-to-pdf",
+    "docx-to-pdf",
+    "pdf-to-docx",
+    "pdf-merge",
+    "PDF변환",
+    "PDF합치기",
+    "DOCX변환",
+    "문서변환",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/html_to_pdf?utm_source=npm&utm_medium=lib&utm_campaign=korean-pdf-tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-pdf-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-pdf-tools/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
